@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#1a1612" />
+    <title>Forbidden Court</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" />
+    <script type="module" crossorigin src="./assets/index-DGd8J7A0.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-2xSN6QrW.css">
+  </head>
+  <body>
+    <div id="frame">
+      <canvas id="scene" width="1280" height="720"></canvas>
+      <div id="prompt" class="hidden"></div>
+      <div id="dialogue" class="hidden">
+        <div id="speaker"></div>
+        <div id="lines"></div>
+        <ul id="choices"></ul>
+      </div>
+      <div id="debug"></div>
+      <div id="corner">
+        <button id="fullscreen" class="hidden" title="Full screen">Full screen</button>
+        <button id="restart" title="Start over">Restart</button>
+        <button id="mute" title="Sound on/off (M)">Sound: on</button>
+        <button id="credits-btn" title="Credits">Credits</button>
+      </div>
+      <div id="inventory"></div>
+      <div id="title">
+        <div class="title-box">
+          <h1>Forbidden Court</h1>
+          <p class="sub">A tale of the inner palace</p>
+          <div class="title-buttons">
+            <button id="begin" disabled>Loading�</button>
+            <button id="new-game" class="hidden">New game</button>
+          </div>
+        </div>
+      </div>
+      <div id="credits" class="hidden">
+        <div id="credits-text"></div>
+        <button id="credits-close">Close</button>
+      </div>
+    </div>
+    <div id="rotate">
+      <div>Turn your phone sideways to play.</div>
+    </div>
+  </body>
+</html>
